@@ -166,7 +166,7 @@ to import all the utility definitions.
 
 ### **LFSR16**
 
-In this assignment, write the *LFSR16* circuit as shown below:
+In this assignment, write the circuit for a 16-bit Linear Feedback Shift Register (*LFSR16*) as shown below:
 
 ![Figure 1: Block Diagram of 4-Bit Adder](figs/LFSR16.png)
 
@@ -189,8 +189,7 @@ Use bit concatentation and bit extraction
 in conjunction with the xor operator *^*.  Run 
 
 ```bash
-sbt
-test:run-main problems.Launcher LFSR16
+./run-problem.sh LFSR16
 ```
 Fix your program as necessary and re-run until it works.
 

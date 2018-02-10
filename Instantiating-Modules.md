@@ -104,7 +104,7 @@ For how to actually access the `io` on the vector modules, refer to the next sec
 #### Vec Shift Reg
 
 The next assignment is to construct a simple bit shift register.
-The following is a the template from `$TUT_DIR/src/main/scala/problems/VecShiftRegisterSimple.scala`:
+The following is the template from `$TUT_DIR/src/main/scala/problems/VecShiftRegisterSimple.scala`:
 
 ```scala
 class VecShiftRegisterSimple extends Module {

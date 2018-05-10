@@ -247,7 +247,7 @@ when (<read condition>) {
 }
 ```
    
-For instance, if you wanted a 128 entry memory of 32 bit UInt values with two asynchronous read ports, with some read enable re and reads from addresses raddr1 and raddr2, we would use the following ```when``` block definition:
+For instance, if you wanted a 128 entry memory of 32 bit UInt values with two asynchronous read ports, with some read enable ```re``` and reads from addresses ```raddr1``` and ```raddr2```, we would use the following ```when``` block definition:
 
 ```scala
 ... 

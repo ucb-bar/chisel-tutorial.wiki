@@ -264,7 +264,7 @@ when (re) {
 ...
 ```
  
-Note that the type and width of the read_port1 and read_port2 should match the type and width of the entries in the Mem.
+Note that the type and width of the ```read_port1``` and ```read_port2``` should match the type and width of the entries in the Mem.
 
 Synchronous Read Ports
 In order to add synchronous read ports to the Chisel Mem class, Chisel requires that the output from the memory be assigned to a Reg type.

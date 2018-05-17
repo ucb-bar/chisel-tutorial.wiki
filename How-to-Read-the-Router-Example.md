@@ -10,7 +10,7 @@ Our Router will support three operations:
 This router has flow control, so operations will only be performed when input is valid and receiving outputs are ready. Let's get started.
 
 ### The source files.
-If you have gotten this far you probably already have understand the organization of a Chisel project.  This write-up is about two files:
+If you have gotten this far you probably already have understood the organization of a Chisel project.  This write-up is about two files:
 1. src/main/scala/examples/Router.scala
 2. src/test/scala/examples/RouterTests.scala
 

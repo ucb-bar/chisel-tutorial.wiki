@@ -117,7 +117,7 @@ Change back to the root directory of the tutorials (the directory containing the
 ./run-examples.sh GCD
 ```
 
-This will generate the firrtl description of the circuit for the component defined in `src/main/scala/examples/GCD.scala` and use the firrtl interpreter to simulate it using the test harness defined in `src/test/scala/examples/GCD.scala`.
+This will generate the firrtl description of the circuit for the component defined in `src/main/scala/examples/GCD.scala` and use the firrtl interpreter to simulate it using the test harness defined in `src/test/scala/examples/GCDTests.scala`.
 If the simulation succeeds, you should see some debug output followed by:
 
 ```bash

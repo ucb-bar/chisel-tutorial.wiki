@@ -107,7 +107,7 @@ This is because Chisel does the bit width inference for you and sets these value
 #### Running the Chisel Simulation
 
 Now that we are familiar with the Chisel code for the `GCD.scala` file, let's try to simulate it by using the tester and the firrtl interpreter.
-First, have a look at the Chisel code in `src/test/scala/examples/GCD.scala`.
+First, have a look at the Chisel code in `src/test/scala/examples/GCDTests.scala`.
 This contains a Chisel implementation of a `PeekPokeTester` and a tester driver which will arrange to simulate the circuit, connect it to the tester, and run the tester on the simulated circuit.
 The tester uses `poke` to drive the circuit's inputs, `step` to run the circuit for a single cycle, and `expect` to verify its output.
 

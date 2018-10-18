@@ -68,6 +68,7 @@ class GCD extends Module {
   })
   val x  = Reg(UInt())
   val y  = Reg(UInt())
+  //in chisel2.2 tutotial use: when   (x > y) { x := x - y }  unless   (x > y) { y := y - x }
   when   (x > y) { x := x - y }
     .elsewhen (x <= y) { y := y - x }
   when (io.e) { x := io.a; y := io.b }

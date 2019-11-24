@@ -202,7 +202,7 @@ However, based on how the input is computed, Chisel will correctly infer each of
 
 A quick inspection of the generated Verilog shows these values are indeed one bit wide:
 
-```bash
+```verilog
 module FullAdder(
   input   clk,
   input   reset,
@@ -255,7 +255,7 @@ class FullAdder extends Module {
 
 As a result, the Chisel compiler should infer each of the intermediate values `a_xor_b, a_and_b, b_and_cin,` and `a_and_cin` are two bits wide. An inspection of the Verilog code correctly shows that Chisel inferred each of the intermediate wires in the calculation to be 2 bits wide.
 
-```bash
+```verilog
 module FullAdder(
   input   clk,
   input   reset,
@@ -340,7 +340,7 @@ class ShiftRegister extends Module {
 If we take a look at the generated Verilog, we will see that Chisel did indeed map our design to a shift register.
 One thing to notice is that the clock signal and reset signals are implicitly attached to our design.
 
-```bash
+```verilog
 module ShiftRegister(input clk, input reset,
     input  io_in,
     output io_out);

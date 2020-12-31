@@ -349,7 +349,9 @@ class DynamicMemorySearch(val n: Int, val w: Int) extends Module {
 and found in $TUT_DIR/src/main/scala/problems/DynamicMemorySearch.scala.
 Notice how it support size and width parameters n and w and how the address width is computed from the size. Run
  
-./run-problems DynamicMemorySearch
+```bash
+./run-problem.sh DynamicMemorySearch
+```
  
 until your circuit passes the tests.
 

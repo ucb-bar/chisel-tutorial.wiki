@@ -113,7 +113,7 @@ class VecShiftRegisterSimple extends Module {
     val out = Output(UInt(8.W))
   })
   val initValues = Seq.fill(4) { 0.U(8.W) }
-  val delays = RegInit(Vec(initValues))
+  val delays = RegInit(VecInit(initValues))
   ...
   io.out := 0.U
 }

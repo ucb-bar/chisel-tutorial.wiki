@@ -95,7 +95,7 @@ These follow straightforwardly from the **ReadCmd** above. Note: The **WriteCmd*
  41  }
 ```
 Ok, things are getting a bit more interesting.  First of all we saw a comment, it's about time, but we are trying to keep things succinct here.  The **RouterIO** is a definition of the **IO** ports of our **Router** Module. Here we go
-* ```class RouterIO(n: Int) extends Bundle {``` This class has a parameter **n**, that according to the comments is the number of fanned outpus.  Perhaps in a more perfect world, one with perfect automatic variable name completion, **n** would have been named **numberOfFannedOutputs**.  **n** will be used in the Bundle to create the desired outputs
+* ```class RouterIO(n: Int) extends Bundle {``` This class has a parameter **n**, that according to the comments is the number of fanned outputs.  Perhaps in a more perfect world, one with perfect automatic variable name completion, **n** would have been named **numberOfFannedOutputs**.  **n** will be used in the Bundle to create the desired outputs
 * ```val read_routing_table_request   = DeqIO(new ReadCmd())``` there are a number of things going on here.
   * We are now using the **ReadCmd** discussed earlier, we are creating an instance of it using the Scala **new** keyword
   * More interestingly we have wrapped the ```new ReadCmd()``` in a **DeqIO**. 

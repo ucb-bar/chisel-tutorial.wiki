@@ -1,5 +1,5 @@
 ### Introduction -- A Chisel Router
-This page will take you through a very detailed, nearly line by line walk through of the implementation of a Router and of the code that tests that implementation. Along the way there will be links to further discussions on specific topics, in particular, the relation ship between what is Chisel and what is Scala.
+This page will take you through a very detailed, nearly line by line walk through of the implementation of a Router and of the code that tests that implementation. Along the way there will be links to further discussions on specific topics, in particular, the relationship between what is Chisel and what is Scala.
 
 > The goal of this page is primarily to provide a reading knowledge of chisel, how to look at the code and break down what is what.  Other docs will describe the development of Chisel code in more detail.
 
